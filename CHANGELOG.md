@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.5](https://github.com/compliance-framework/plugin-aws-vpc/compare/v0.3.4...v0.3.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#61](https://github.com/compliance-framework/plugin-aws-vpc/issues/61)) ([03d980a](https://github.com/compliance-framework/plugin-aws-vpc/commit/03d980a0fd49aa6310e903bc9a097fd22e277a80))
+* **deps:** update aws-sdk-go-v2 monorepo ([#63](https://github.com/compliance-framework/plugin-aws-vpc/issues/63)) ([d63536c](https://github.com/compliance-framework/plugin-aws-vpc/commit/d63536c49ff92449e2c55efa37aec556d3c4658c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#68](https://github.com/compliance-framework/plugin-aws-vpc/issues/68)) ([074d45c](https://github.com/compliance-framework/plugin-aws-vpc/commit/074d45cb7b90c8d2bff89b80029b39735335f643))
+* **deps:** update aws-sdk-go-v2 monorepo ([#69](https://github.com/compliance-framework/plugin-aws-vpc/issues/69)) ([8fe177e](https://github.com/compliance-framework/plugin-aws-vpc/commit/8fe177e76bb442b4c8c6c07d11268530a30887ae))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.26 ([#66](https://github.com/compliance-framework/plugin-aws-vpc/issues/66)) ([a75e79c](https://github.com/compliance-framework/plugin-aws-vpc/commit/a75e79c7825163ba1024d08d0fb85c81941b5ced))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.27 ([#67](https://github.com/compliance-framework/plugin-aws-vpc/issues/67)) ([7cb4060](https://github.com/compliance-framework/plugin-aws-vpc/commit/7cb40604eb47d960d7421630744621a25913f46c))
+* **deps:** update security fixes (gomod) [security] ([#65](https://github.com/compliance-framework/plugin-aws-vpc/issues/65)) ([a8127df](https://github.com/compliance-framework/plugin-aws-vpc/commit/a8127df6e8ee6e7ec5137a877e22dd0a9f2caeb5))
+
 ## [0.3.4](https://github.com/compliance-framework/plugin-aws-vpc/compare/v0.3.3...v0.3.4) (2026-12-02)
 
 
